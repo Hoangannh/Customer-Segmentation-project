@@ -1,0 +1,14 @@
+# Packages for the notebooks in notebooks/ (written for Google Colab)
+# For the AI agent, use ai_agent/requirements.txt
+pandas
+numpy
+dask[dataframe]
+scikit-learn
+scipy
+hdbscan
+minisom
+matplotlib
+seaborn
+plotly
+joblib
+# DBCV score: pip install git+https://github.com/FelSiq/DBCV

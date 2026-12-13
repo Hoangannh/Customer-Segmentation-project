@@ -1,0 +1,12 @@
+# Versions used during development (January 2026)
+langchain==1.2.0
+langchain-core==1.2.5
+langchain-openai==1.1.6
+langchain-google-genai==4.1.2
+openai==2.14.0
+ragas==0.4.3
+datasets==4.5.0
+pandas==2.3.3
+plotly==6.5.1
+python-dotenv==1.2.1
+streamlit==1.52.2
